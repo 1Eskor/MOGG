@@ -1,9 +1,30 @@
-# MOGG AI — Crowdsourced Original Game Arcade
+Mogg AI — AI-Powered Casino and Wagering Platform
 
-MOGG AI is a crowdsourced, free-to-play entertainment platform where creators submit absurd, original **AI-Generated Media**, **Coded Phaser 3**, and **Hybrid** browser games, the community plays demos and votes in **The Waiting Room**, and a curated selection earns one of the limited **Main Platform** slots.
+Mogg AI is a technology project exploring an AI-powered casino and wagering platform built around creator-submitted games, AI-generated media, conventional game engines, programmable game logic, and cryptographic verification.
 
-> **Compliance Notice**: MOGG AI is strictly a free-to-play entertainment platform. Reputation scores, badges, and Arcade Points are non-purchasable, non-transferable, and carry zero monetary value or prize redemption.
+The platform explores an extensible architecture in which independent creators and developers can submit original casino games and interactive wagering experiences. These submissions may incorporate AI-generated images, animations, video, audio, conventional game assets, executable game logic, and configurable game rules.
 
+The technical concepts explored include:
+
+AI-generated casino games: Games incorporating creator-submitted synthetic media and generated visual outcomes.
+
+Programmable game logic: Support for conventional coded games, dynamic game states, and hybrid AI-media/code-driven experiences.
+
+Cryptographic verification: Hashing and version identification of submitted game packages, assets, and configurations.
+
+Verifiable randomness: Exploring externally verifiable sources of randomness and their relationship to game execution.
+
+Game validation: Technical inspection, testing, and verification of submitted games and their declared behaviour.
+
+Creator-submitted content: A submission and review pipeline for independently developed games.
+
+Community-driven discovery: Community participation, game rankings, curation, and promotion of submitted games.
+
+Game hosting infrastructure: A platform architecture for executing and distributing games created using different development tools and engines.
+
+Mogg AI explores the combination of artificial intelligence, user-generated game content, conventional software development, cryptographic techniques, and casino-style gaming within a unified platform architecture.
+
+This repository documents the project's concepts, technical architecture, development, and implementation.
 ---
 
 ## Tech Stack
